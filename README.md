@@ -22,5 +22,7 @@ no build command or framework preset.
 
 ## Credit
 
-The brand mark, palette and copy are adapted from the upstream project, which
-is MIT-licensed.
+The idea and the original project come from
+[Terence-Sseremba/aqua-resilience](https://github.com/Terence-Sseremba/aqua-resilience),
+which is MIT-licensed. This repo holds only a demo front end. Its brand mark,
+palette and copy are adapted from that project.
